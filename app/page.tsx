@@ -11,12 +11,12 @@ export default function Home() {
         <h1 className="text-2xl font-black bg-gradient-to-r from-violet-400 via-purple-500 to-fuchsia-500 bg-clip-text text-transparent">
           Bhanusri
         </h1>
-
         <div className="flex gap-6 justify-end text-sm font-medium text-violet-200">
-          <p>Projects</p>
-          <p>About</p>
-          <p>Contact</p>
-          <p>Experience</p>
+          <a href="#projects">Projects</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
         </div>
       </header>
 

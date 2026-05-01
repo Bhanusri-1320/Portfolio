@@ -29,7 +29,10 @@ const experiences = [
 
 export default function WorkExperience() {
   return (
-    <section className="py-16 px-6 bg-gradient-to-br from-[#0f172a] to-[#1e293b]">
+    <section
+      id="experience"
+      className="py-16 px-6 bg-gradient-to-br from-[#0f172a] to-[#1e293b]"
+    >
       <h2 className="text-4xl font-bold text-center text-[#9b4de1] mb-12">
         Work Experience
       </h2>

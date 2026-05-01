@@ -35,7 +35,10 @@ const techStack = [
 
 export default function TechStack() {
   return (
-    <section className="rounded-3xl border border-violet-400/20 bg-white/5 backdrop-blur-md p-10 shadow-[0_0_30px_rgba(168,85,247,0.12)]">
+    <section
+      id="skills"
+      className="rounded-3xl border border-violet-400/20 bg-white/5 backdrop-blur-md p-10 shadow-[0_0_30px_rgba(168,85,247,0.12)]"
+    >
       <h2 className="text-3xl font-bold text-center text-white mb-12">
         Tech Stack
       </h2>
